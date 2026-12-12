@@ -1,0 +1,26 @@
+/* Style the video: 100% width and height to cover the entire window */
+#videobakgrund {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+}
+
+/* Add some content at the bottom of the video/page */
+.text {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: #f1f1f1;
+  width: calc(100% - 16px);
+  padding: 20px;
+  margin: 8px;
+  box-sizing: border-box;
+}
+
+/* gör länk mer synlig */
+a {
+    color: #00f1f1;
+}
