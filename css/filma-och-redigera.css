@@ -26,3 +26,10 @@ header h1 {
     width: 100%;
     height: calc(100vw * 9/16)
 }
+
+#QnA {
+    background-color: blue;
+    border-radius: 8px;
+    max-width: 25em;
+    margin: 0 auto;
+}
