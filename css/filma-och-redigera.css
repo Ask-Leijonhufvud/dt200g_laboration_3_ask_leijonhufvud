@@ -20,11 +20,12 @@ header h1 {
     padding: 20px 0;
 }
 
-#video-placeholder {
+#videoframe {
     max-width: 1280px;
     max-height: 720px;
     width: 100%;
-    height: calc(100vw * 9/16)
+    height: calc(100vw * 9/16);
+    margin: 0 auto;
 }
 
 #QnA {
