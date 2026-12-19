@@ -13,7 +13,7 @@ body p, body h1 {
 }
 
 header {
-    background-color: blue;
+    background-color: darkblue;
 }
 header h1 {
     margin: 0;
@@ -29,7 +29,7 @@ header h1 {
 }
 
 #QnA {
-    background-color: blue;
+    background-color: darkblue;
     border-radius: 8px;
     max-width: 25em;
     margin: 0 auto;
